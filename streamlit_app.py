@@ -18,7 +18,7 @@ if st.button("Analyze Sentiment"):
         with st.spinner("Analyzing..."):
             # Call your Flask backend
             response = requests.post(
-                "http://192.168.1.37:5000/predict", # Copy the URL from your running Flask server.
+                "https://amazon-review-sentiment-analysis-c0t6.onrender.com/predict", 
                 json={"reviews": review}
             )
             result = response.json()
