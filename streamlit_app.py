@@ -21,7 +21,13 @@ if st.button("Analyze Sentiment"):
                 "https://amazon-review-sentiment-analysis-c0t6.onrender.com/predict", 
                 json={"reviews": review}
             )
-            result = response.json()
+            if response.ok:
+                result = response.json()
+            else:
+                st.error(f"API Error {response.status_code}")
+                st.code(response.text[:1000])
+                st.stop()
+            # result = response.json()
         # Display result
         sentiment = result['prediction']  # 'positive' or 'negative'
         # confidence = result['confidence']
