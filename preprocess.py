@@ -12,7 +12,7 @@ from nltk.stem import WordNetLemmatizer
 from nltk.tokenize import word_tokenize
 import re
 
-def process_review(review):
+def preprocess(review):
     # Convert review into lowercase form
     review_lower = review.lower()
 
