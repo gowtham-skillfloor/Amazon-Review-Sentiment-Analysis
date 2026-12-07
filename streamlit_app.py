@@ -18,7 +18,7 @@ if st.button("Analyze Sentiment"):
         with st.spinner("Analyzing..."):
             # Call your Flask backend
             response = requests.post(
-                "https://amazon-review-sentiment-analysis-c0t6.onrender.com/predict", 
+                "https://amazon-review-sentiment-analysis-1-lzy9.onrender.com/predict", 
                 json={"reviews": review}
             )
             if response.ok:
